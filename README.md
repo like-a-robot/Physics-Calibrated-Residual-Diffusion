@@ -21,7 +21,7 @@ $$
 Here, $U$ expands zonal states to the CFD grid and $D_\phi$ decodes the fine-scale residual.
 ![Physics-calibrated residual diffusion model for transient temperature field reconstruction.](docs/assets/framework.png)
 
-*Figure 6 from the manuscript. Coarse-fine scale hierarchical calibration framework.*
+*Figure 6 Offline training and online inference of the residual diffusion model.*
 
 ## Experiments
 
@@ -30,7 +30,7 @@ The method is evaluated using two data center cases:
 - **Istanbul, Turkey:** A publicly available benchmark from the Radius Solution Center. Nine experimental temperature measurements are used to assess the steady-state CFD model, yielding an RMSE of **0.921 °C**. Under extrapolation conditions, the proposed method achieves full-field and top 5% hot-spot RMSEs of **0.651 °C** and **1.205 °C**.
 - **Yiwu County, Hami, China:** A real-world data center with 70 racks and 46 cooling units. The proposed method achieves full-field and top 5% hot-spot RMSEs of **0.358 °C** and **0.367 °C**.
 
-Comparisons include **Zone-Analysis-Const**, **4D-SRDA**, and **DiffSRDA**.
+Comparisons include **Zone-Analysis-Const**, **4D-SRDA**,**Deterministic Residual** and **DiffSRDA**.
 
 ## Code
 
